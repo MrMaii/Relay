@@ -1,0 +1,60 @@
+/* Wires and cells share one clock. Clip the face while its measured ports
+   remain stationary on their own projected plane. */
+#wires .edge {stroke-linejoin:round;stroke-linecap:round;stroke-width:1.35}
+#wires.routing .edge:not(.lit) {stroke:#71809254;stroke-width:1}
+#wires .edge.lit {stroke:#202737;stroke-width:2.4}
+#wires .flow {stroke-linecap:round;stroke-width:2.5;stroke-dasharray:.17 1.1}
+.tree .branchNode.linked .port {border-color:var(--ink);background:var(--hi)}
+.tree .branchNode.linked:not(:hover,:focus-visible) {box-shadow:inset 3px 0 var(--ink),0 6px 15px -9px #25345180}
+
+@media (prefers-reduced-motion:no-preference){
+  .connection:not(.filtering) .project.on .socket {animation:treeContact .23s var(--ease)}
+  #wires .edge {transition:stroke .16s,stroke-width .16s;animation:runWire .168s var(--wait) cubic-bezier(.32,.18,.35,1) backwards}
+  #wires .flow {animation:treePulse .224s var(--wait) ease-out backwards, var(--route-pulse,none) .28s var(--relay) ease-out}
+  #wires .flow.tracing {--route-pulse:treeFollow}
+  .tree .branchNode {animation:treeFace .237s var(--ease) var(--arrive) backwards}
+  .tree .branchNode .grow {animation:treeLabel .236s var(--ease) calc(var(--arrive) + 38ms) backwards}
+  .tree .branchNode .port {animation:treeContact .24s var(--ease) var(--arrive) backwards}
+  .tree .branchNode :is(.port,.out,.vendorMark,.ico,small,time) {transition:color .17s,background-color .17s,translate .23s var(--ease)}
+  .tree .branchNode:is(:hover,:focus-visible)>.ico {translate:3px 0}
+  .tree .branchNode.linked>.vendorMark {color:#52637a}
+  .tree .branchNode:is(:hover,:focus-visible)>.vendorMark {color:var(--hi)}
+  /* A new search result or a keyboard target must be visible immediately. */
+  .connection.filtering :is(.branchNode,.branchNode *,.list,.projectlist),
+  .connection.filtering #wires .edge {animation:none}
+  /* Keep the entrance timeline running during a rapid Tab pass. Removing
+     animation on focus would restart the delay as soon as focus moves on. */
+  .tree .branchNode:focus-visible,.tree .branchNode:focus-visible .grow {opacity:1!important;clip-path:none!important;translate:none!important}
+  .connection.filtering #wires .flow {animation:var(--route-pulse,none) .28s var(--relay) ease-out}
+  @keyframes treeContact {
+    0% {scale:.35;background:var(--hi)}
+    48% {scale:1.28;background:var(--hi)}
+  }
+  @keyframes treePulse {
+    0% {opacity:0;stroke-dashoffset:.17}
+    12%,70% {opacity:1}
+    100% {opacity:0;stroke-dashoffset:-1}
+  }
+  @keyframes treeFollow {
+    from {opacity:1;stroke-dashoffset:0}
+    72% {opacity:1}
+    to {opacity:0;stroke-dashoffset:-1}
+  }
+  @keyframes treeFace {
+    0% {opacity:0;clip-path:inset(-12px 98% -12px -12px)}
+    55% {opacity:1}
+    100% {clip-path:inset(-12px)}
+  }
+  @keyframes treeLabel {
+    from {opacity:0;translate:-7px 0}
+  }
+}
+
+/* Scrolling uncovers an existing branch, so do not replay its entrance. */
+.tree .branchNode.arrived,.tree .branchNode.arrived * ,#wires .edge.arrived{animation:none}
+#wires .flow.arrived{animation:var(--route-pulse,none) .28s var(--relay) ease-out}
+.connection .projectlist{overflow-anchor:none}
+@media(min-width:800px){
+  .connection .project{content-visibility:auto;contain-intrinsic-block-size:auto 48px}
+  .connection .project.on{content-visibility:visible}
+}

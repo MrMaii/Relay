@@ -1,0 +1,52 @@
+const {start}=require('./preview.cjs')
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+async function run(){
+  const {server,url,data}=await start()
+  let browser
+  try{
+    data.accounts[2].running=true
+    browser=await chromium.launch({channel:'msedge',headless:true,args:['--enable-unsafe-swiftshader']})
+    const page=await browser.newPage({locale:'zh-CN',viewport:{width:1120,height:730},reducedMotion:'reduce'})
+    const calls=[],errors=[]
+    page.on('pageerror',e=>errors.push(e.message))
+    page.setDefaultTimeout(4800)
+    const click=(op,id)=>page.locator('[data-action="'+op+'"]'+(id?'[data-id="'+id+'"]':'')).first().click()
+    const heading=s=>page.locator('dialog[open] h2',{hasText:s}).waitFor()
+    await page.route('**/api',route=>{
+      const r=route.request().postDataJSON()
+      if(!['closeWindow','windowOnly','restart'].includes(r.op))return route.continue()
+      calls.push(r)
+      const send=body=>route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(body)})
+      if(r.id==='draft')return send({warning:true,details:'请先处理保存提示'})
+      const n=calls.filter(c=>c.id==='lab').length
+      if(n<=2)return send({confirm:true,review:'test'+n,details:'有活动任务 '+n})
+      return send({details:'仅关闭窗口，应用仍在后台。'})
+    })
+    await page.goto(url)
+    await page.waitForSelector('body:not(.starting) .channel')
+    await click('nav','accounts')
+    await click('batchClose')
+    for(const box of await page.locator('.closeChoice').all())await box.check()
+    await click('windowOnly')
+    await heading('请确认任务状态')
+    const action=page.locator('#interruptConfirm')
+    assert.match(await action.textContent(),/关窗/)
+    assert.equal(calls.length,2)
+    assert.ok(calls.every(x=>x.allowInterrupt===false))
+    await action.click()
+    await page.locator('.dlgbody',{hasText:'有活动任务 2'}).waitFor()
+    assert.equal(calls.at(-1).review,'test1')
+    await action.click()
+    await heading('部分窗口未完成')
+    assert.equal(calls.at(-1).review,'test2')
+    assert.equal(calls.filter(x=>x.id==='draft').length,1)
+    assert.ok(calls.every(x=>x.op==='windowOnly'))
+    const body=await page.locator('dialog[open] .dlgbody').innerText()
+    assert.match(body,/处理保存提示/)
+    assert.match(body,/仍在后台/)
+    assert.deepEqual(errors,[])
+    console.log('PASS · batch close, changing tasks, exact confirmation, preserve earlier warning')
+  }finally{await browser?.close();server.close()}
+}
+run().catch(e=>{console.error(e);process.exitCode=1})

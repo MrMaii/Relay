@@ -1,0 +1,62 @@
+/* Preserve camera matrices. The narrow registration line moves independently. */
+@media (prefers-reduced-motion:no-preference){
+  #nav,.tabs,.docRow,.project,.documents,.cards,.route,.strip-head .row,.strip-head button{position:relative}
+  .tabs button{position:relative}
+  .navitem.on,.tabs>.on,.project.on,.channel.chosen,.docRow.selected,.strip-head .row .picked{z-index:1;isolation:isolate;overflow:visible}
+  .tabs>.on,.project.on,.docRow.selected,.channel.chosen,.strip-head .row .picked{box-shadow:none}
+  .tabs>.on:after,.project.on:after,.channel.chosen:after,.docRow.selected:after,.strip-head .picked:after,.profile.here:after{
+    content:"";pointer-events:none;position:absolute;display:block;inset:auto 0 0;height:3px;
+    background:var(--hi);transform-origin:left center;z-index:3
+  }
+  .channel.chosen:after,.docRow.selected:after,.project.on:after,.profile.here:after{
+    inset:0 auto 0 0;width:4px;height:auto;transform-origin:0 0
+  }
+  .profile.here{box-shadow:0 16px 35px -21px #12182577}
+  .channel.chosen:after{width:6px}
+  .profile,.projectlist,.list,.syncOptions,.syncBody>.tabs,.mergeSheet>.tabs{animation:none}
+  .navitem,.navitem span,.tab,.tabs button,.channel .glyph,.channel>.ch-name,.project .marks,.dirRow>.dirSymbol,.docRow .vendorMark{
+    transition:color .15s,background-color .18s,translate .27s var(--ease),scale .18s var(--ease),filter .2s
+  }
+  .navitem .ico,.module-tools button .ico{transition:rotate .38s var(--ease),translate .32s var(--ease)}
+  .navitem:not(.on):hover .ico{translate:0 -2px}
+  :is(.navitem,.tabs button,.channel,.pin,.docRow button,.dirRow,.activate,.mergeEntry):enabled:active{scale:.985;transition-duration:.065s}
+  .channel:not(.chosen):hover>.ch-name,.dirRow:hover>.dirSymbol{translate:3px 0}
+  .channel:not(.chosen):hover .glyph,.project:not(.on):hover .marks,.docRow:hover .vendorMark{scale:1.09}
+  .channel.chosen{animation:register-channel .28s var(--ease)}
+  @keyframes register-channel{from{border-color:#767f90}to{border-color:transparent}}
+  .active-actions .activate .ico{transition:translate .23s var(--ease),transform .28s var(--ease)}
+  .active-actions .activate:hover .ico{translate:2px -1px}
+  .module-tools [data-action=expand][aria-expanded=true] .ico{rotate:-180deg}
+  .module-tools [data-action=reset]:hover .ico{rotate:-50deg}
+  .expanded .pin{animation:label-out .305s .135s var(--ease) backwards}
+  .expanded .pin:nth-child(2){animation-delay:.20s;--dx:-10px}
+  .expanded .pin:nth-child(3){animation-delay:.25s}
+  @keyframes label-out{from{opacity:0;translate:var(--dx,10px) 0;clip-path:inset(0 92% 0 0)}to{opacity:1;translate:0 0;clip-path:inset(-8%)}}
+  #stage.folding .layer-links{display:block;pointer-events:none}
+  #stage.folding .pin{pointer-events:none;animation:pin-out .15s ease-in both}
+  @keyframes pin-out{to{opacity:0;clip-path:inset(0 100% 0 0)}}
+  .pin{transition:color .22s,background-color .21s,scale .23s var(--ease)}
+  .pin:is(:focus-visible,:hover){scale:1.035}
+  .pin:before{content:'';position:absolute;width:16px;height:1px;top:50%;left:-20px;pointer-events:none;background:linear-gradient(90deg,#151a21 0 65%,var(--hi) 65%)}
+  .pin:nth-child(2):before{left:100%}
+  .route .terminal{position:relative}
+  .route.connecting .terminal:after{
+    content:"";position:absolute;pointer-events:none;height:2px;bottom:3px;left:13%;width:74%;
+    background:linear-gradient(90deg,transparent,#53617566 32%,var(--hi) 80%,transparent);transform-origin:left;
+    animation:charge .48s var(--ease) both
+  }
+  .route.connecting label:last-child .terminal:after{animation-delay:.115s}
+  @keyframes charge{0%{opacity:0;scale:0 1}55%{opacity:1}100%{opacity:0;scale:1 1}}
+  .profile .card-foot,.profile .provider{transition:color .15s,border-color .2s}
+  .profile .logo img{transition:scale .34s var(--ease)}
+  .profile:hover .logo img{scale:1.06}
+  .dirRow .dirPort,.dirRow>.ico,.docRow .icon-btn{transition:translate .22s,scale .22s}
+  .dirRow:is(:hover,:focus-visible)>.ico{translate:3px 0}
+  .dirRow:is(:hover,:focus-visible) .dirPort{scale:1.32}
+  .trail button span{transition:translate .22s var(--ease)}
+  .trail button:is(:hover,:focus-visible) span{translate:0 -1px}
+  .pathRule{animation:register-rule .43s .035s var(--ease) backwards;transform-origin:left}
+  @keyframes register-rule{from{scale:0 1;opacity:0}}
+  .position .marksBar{transition:opacity .25s}
+}
+

@@ -1,0 +1,84 @@
+/* The outer transform belongs to the spatial camera. Animate local
+   controls and text in the plane of each panel. */
+@media (prefers-reduced-motion:no-preference){
+  :is(.btn,.icon-btn,.footLink,.plain,.link,.more,.textAction,.search,.activate,.toggle,.menuitem,.recent-item,.chatrow,.noterow){
+    transition:background-color .18s,color .16s,box-shadow .2s,border-color .18s,scale .16s var(--ease),opacity .18s;
+  }
+  :is(.btn,.icon-btn,.footLink,.plain,.link,.textAction,.search,.more):enabled:active{scale:.96;transition-duration:.065s}
+  :is(.menuitem,.recent-item,.chatrow,.noterow):enabled:active{scale:.993}
+  :is(.btn,.plain,.link,.textAction,.search,.icon-btn,.toggle,.footLink,dialog button,summary):focus-visible{animation:focus-in .21s var(--ease)}
+  @keyframes focus-in{from{outline-offset:6px;outline-color:#daa900}}
+  :is(.icon-btn,.search,.link,.menuitem,.plain,.footLink,.chatrow,.noterow,.recent-item)>.ico{
+    transition:translate .23s var(--ease),rotate .32s var(--ease),scale .19s var(--ease),color .16s;
+  }
+  :is(.menuitem,.recent-item,.chatrow,.noterow):is(:hover,:focus-visible){
+    box-shadow:inset 3px 0 var(--hi);
+  }
+  :is(.menuitem,.recent-item,.chatrow,.noterow,.link,.plain,.footLink):is(:hover,:focus-visible)>.ico{translate:2px 0}
+  :is(.icon-btn,.search):is(:hover,:focus-visible)>.ico{scale:1.1}
+  :is([data-action=add],[data-action=refresh]):is(:hover,:focus-visible)>.ico{rotate:90deg}
+  [data-action=settings]:is(:hover,:focus-visible)>.ico{rotate:33deg}
+  .icon-btn[data-action=close]:hover>.ico{rotate:90deg}
+  .icon-btn:is([data-action=dirPage],[data-action=pageNext],[data-action=docNext]):hover>.ico{translate:2px 0}
+  .icon-btn:is([data-action=ascend],[data-action=pagePrev],[data-action=docPrev],[data-action=dirPage][data-id="-1"]):hover>.ico{translate:-2px 0}
+  .mergeEntry svg:first-child path{transition:translate .3s var(--ease)}
+  .mergeEntry:is(:hover,:focus-visible) svg:first-child path:nth-child(2){translate:2px 0}
+  .mergeEntry:is(:hover,:focus-visible):after{animation:hatch .52s var(--ease)}
+  @keyframes hatch{from{translate:-35% 0;opacity:0}}
+
+  .field, input:not([type=checkbox]),select,textarea{transition:box-shadow .22s,border-color .24s,background-color .21s}
+  .field{position:relative}
+  .field:after,.dlghead:after,#toast:after{
+    content:"";position:absolute;bottom:0;left:0;right:0;height:2px;
+    background:var(--hi);transform-origin:left;pointer-events:none;
+  }
+  .field:after{scale:0 1;transition:scale .32s var(--ease)}
+  .field:focus-within:after{scale:1}
+  .field .ico{transition:rotate .3s var(--ease),color .16s}
+  .field:focus-within .ico{rotate:-12deg;color:var(--ink)}
+  .copyRow,.projectPick,.check{transition:background-color .21s,box-shadow .22s}
+  input[type=checkbox]:enabled:checked:focus{animation:checked-in .24s var(--ease)}
+  @keyframes checked-in{from{scale:.76}60%{scale:1.085}}
+  .toggle,.toggle.on{justify-content:flex-start}
+  .toggle:before{transition:translate .27s var(--ease),scale .14s var(--ease),background-color .17s}
+  .toggle.on:before{translate:14px}
+  .toggle:enabled:active:before{scale:.88}
+  .toggle.switched:before{animation:slide-off .32s var(--ease)}
+  .toggle.on.switched:before{animation-name:slide-on}
+  @keyframes slide-off{from{translate:14px;background:var(--hi)}40%{scale:1.16 .9}}
+  @keyframes slide-on{from{translate:0;background:white}40%{scale:1.16 .9}}
+  button.working[aria-busy=true]:is([data-action=refresh],[data-action=unionReload],[data-action=sync])>.ico{animation:spin .88s linear infinite}
+  button.working[aria-busy=true]{animation:working .82s ease-in-out alternate infinite}
+  @keyframes working{from{opacity:.48}to{opacity:.81}}
+
+  /* Let close() and showModal() own modality and focus throughout. */
+  #dialog{opacity:0;scale:.988;translate:0 6px;transition:opacity .12s,scale .14s ease-in,translate .14s ease-in,overlay .14s allow-discrete,display .14s allow-discrete}
+  #dialog[open]{opacity:1;scale:1;translate:0;transition:opacity .17s,scale .28s var(--ease),translate .29s var(--ease)}
+  #dialog::backdrop{opacity:0;transition:opacity .15s,overlay .15s allow-discrete,display .15s allow-discrete}
+  #dialog[open]::backdrop{opacity:1;transition-duration:.22s}
+  @starting-style{
+    #dialog[open]{opacity:0;scale:.982;translate:0 10px}
+    #dialog[open]::backdrop{opacity:0}
+  }
+  #dialog .dlghead{position:relative}
+  .dlghead:after{animation:line-pass .55s var(--ease) both}
+  @keyframes line-pass{
+    0%{scale:0 1}62%{scale:1;opacity:1}100%{scale:1;opacity:0}
+  }
+  #dialog :is(.stack>*,.row,.between,pre,.groupEntry,.strip-items){animation:none}
+  #dialog .strip .bar i{animation:column-rise .46s var(--ease) var(--day-delay,0s) backwards}
+  #dialog .bar .tip{animation:tip-up .18s var(--ease)}
+  @keyframes column-rise{from{height:0;opacity:0}}
+  @keyframes tip-up{from{translate:0 4px;opacity:0}}
+  @supports selector(details::details-content){
+    #dialog details{interpolate-size:allow-keywords}
+    #dialog details::details-content{height:0;opacity:0;overflow:clip;transition:height .29s var(--ease),opacity .18s,content-visibility .29s allow-discrete}
+    #dialog details[open]::details-content{height:auto;opacity:1}
+  }
+  #toast{opacity:0;translate:0 6px;transition:opacity .15s,translate .15s,display .15s allow-discrete}
+  #toast.show{opacity:1;translate:0;transition:opacity .2s,translate .3s var(--ease)}
+  @starting-style{#toast.show{opacity:0;translate:0 9px}}
+  #toast.show:after{animation:toast-life var(--toast-time,3.2s) linear forwards;transform-origin:left}
+  #toast.show.error:after{background:#ffeaeb;--toast-time:6.8s}
+  @keyframes toast-life{to{scale:0 1}}
+}
