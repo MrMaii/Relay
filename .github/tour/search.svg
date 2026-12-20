@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="480" viewBox="0 0 768 480" role="img" aria-labelledby="title desc">
+<title id="title">Relay · QUICK  /  FIND</title>
+<desc id="desc">Ctrl plus K opens search across accounts, projects, conversations and memory.</desc>
+<style>
+  text{font-family:Consolas,"Liberation Mono",monospace}
+  .face{font-family:"Arial Narrow",Arial,sans-serif;font-weight:800}
+  .ink{fill:#152037}
+  .gold{fill:#ffda00}
+  .line{stroke:#6881a5}
+  .fine{stroke-width:1.4;fill:none}
+  .type{font-weight:600}
+  .shine{opacity:0}
+  .travel,.later,.latest{stroke-dasharray:8 222;stroke-dashoffset:-46}
+
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes press{0%,14%,46%,100%{transform:translateY(0)}22%,33%{transform:translateY(16px)}}
+    .keyCtrl,.keyK{animation:press 5s cubic-bezier(.35,0,.3,1) infinite}
+    .keyK{animation-delay:.19s}
+  }
+  #still:target *{animation:none!important}
+</style>
+<defs>
+  <linearGradient id="day" x1="0%" y1="10%" x2="97%" y2="79%">
+    <stop offset="0%" stop-color="#e5eaf0"/><stop offset="28%" stop-color="#eff2f5"/><stop offset="52%" stop-color="#fbfcfb"/><stop offset="67%" stop-color="#eff3f8"/><stop offset="85%" stop-color="#d9e1ed"/><stop offset="100%" stop-color="#eff2f6"/>
+  </linearGradient>
+  <radialGradient id="focus" cx="51%" cy="48%" r="56%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".98"/><stop offset="43%" stop-color="#ffffff" stop-opacity=".74"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="shade" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#14285c" stop-opacity=".48"/><stop offset="28%" stop-color="#2d3a73" stop-opacity=".36"/><stop offset="72%" stop-color="#324b87" stop-opacity=".13"/><stop offset="100%" stop-color="#3c549a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mist" x1="9%" y1="4%" x2="92%" y2="96%">
+    <stop offset="0%" stop-color="#c0cde1" stop-opacity=".8"/><stop offset="16%" stop-color="#f8fcff" stop-opacity=".95"/><stop offset="38%" stop-color="#d0daed" stop-opacity=".85"/><stop offset="67%" stop-color="#f0f8ff" stop-opacity=".84"/><stop offset="84%" stop-color="#d4e3fb" stop-opacity=".79"/><stop offset="100%" stop-color="#f9fcff" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="rim" x1="3%" y1="96%" x2="100%" y2="5%">
+    <stop offset="0%" stop-color="#18243d"/><stop offset="7%" stop-color="#a5b9ff"/><stop offset="12%" stop-color="#ffffff"/><stop offset="17%" stop-color="#a3b7d0"/><stop offset="27%" stop-color="#fbffff"/><stop offset="36%" stop-color="#92adfe"/><stop offset="47%" stop-color="#ffffed"/><stop offset="54%" stop-color="#7c8eb8"/><stop offset="68%" stop-color="#343f66"/><stop offset="80%" stop-color="#d8edff"/><stop offset="95%" stop-color="#ffffff"/><stop offset="100%" stop-color="#435aab"/>
+  </linearGradient>
+  <linearGradient id="aberration" x1="2%" y1="69%" x2="91%" y2="35%">
+    <stop offset="0%" stop-color="#5871cc"/><stop offset="13%" stop-color="#fffffc"/><stop offset="21%" stop-color="#6872ff"/><stop offset="30%" stop-color="#fcffff"/><stop offset="34%" stop-color="#f8ce7f"/><stop offset="47%" stop-color="#c2f9ff"/><stop offset="49%" stop-color="#0a31ff"/><stop offset="55%" stop-color="#99ceff"/><stop offset="64%" stop-color="#ffeffe"/><stop offset="81%" stop-color="#ffc188"/><stop offset="85%" stop-color="#fffef5"/><stop offset="97%" stop-color="#dfe7ff"/><stop offset="100%" stop-color="#3486ff"/>
+  </linearGradient>
+  <linearGradient id="bezel" x1="15%" y1="10%" x2="85%" y2="92%">
+    <stop offset="0%" stop-color="#f7ffff"/><stop offset="14%" stop-color="#8799bb"/><stop offset="18%" stop-color="#fff"/><stop offset="32%" stop-color="#fff"/><stop offset="40%" stop-color="#80a8ff"/><stop offset="49%" stop-color="#f9ffff"/><stop offset="57%" stop-color="#99c7ff"/><stop offset="63%" stop-color="#fbfaff"/><stop offset="70%" stop-color="#abb3e6"/><stop offset="83%" stop-color="#fff"/><stop offset="90%" stop-color="#e7efff"/><stop offset="100%" stop-color="#feffff"/>
+  </linearGradient>
+  <linearGradient id="haze" x1="0%" y1="10%" x2="98%" y2="36%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".04"/><stop offset="27%" stop-color="#fffaff" stop-opacity=".03"/><stop offset="27.3%" stop-color="#caf1ff" stop-opacity=".18"/><stop offset="34%" stop-color="#ffffff" stop-opacity=".10"/><stop offset="45%" stop-color="#ffffff" stop-opacity=".02"/><stop offset="64%" stop-color="#ffffff" stop-opacity=".07"/><stop offset="66%" stop-color="#ffffff" stop-opacity=".2"/><stop offset="71%" stop-color="#ffffff" stop-opacity=".08"/><stop offset="72%" stop-color="#99b5ff" stop-opacity=".06"/><stop offset="81%" stop-color="#ffffff" stop-opacity=".04"/><stop offset="90%" stop-color="#ffffff" stop-opacity=".18"/><stop offset="100%" stop-color="#c1cbf8" stop-opacity=".08"/>
+  </linearGradient>
+  <linearGradient id="deep" x1="0%" y1="0%" x2="88%" y2="98%">
+    <stop offset="0%" stop-color="#8dc8ff"/><stop offset="7%" stop-color="#0041e5"/><stop offset="13%" stop-color="#153897"/><stop offset="17%" stop-color="#0b1b3c"/><stop offset="24%" stop-color="#111c2b"/><stop offset="34%" stop-color="#111b2e"/><stop offset="49%" stop-color="#132447"/><stop offset="57%" stop-color="#101f3a"/><stop offset="62%" stop-color="#0c1931"/><stop offset="75%" stop-color="#080e1a"/><stop offset="81%" stop-color="#041951"/><stop offset="90%" stop-color="#0036f3"/><stop offset="95%" stop-color="#0d54fa"/><stop offset="100%" stop-color="#cfedff"/>
+  </linearGradient>
+  <linearGradient id="crystal" x1="6%" y1="100%" x2="98%" y2="8%">
+    <stop offset="0%" stop-color="#daeaff"/><stop offset="8%" stop-color="#496dff"/><stop offset="12%" stop-color="#0d37d2"/><stop offset="18%" stop-color="#657dff"/><stop offset="33%" stop-color="#ebffff"/><stop offset="42%" stop-color="#8cbdff"/><stop offset="53%" stop-color="#e9f5ff"/><stop offset="62%" stop-color="#608cff"/><stop offset="72%" stop-color="#2034bb"/><stop offset="84%" stop-color="#fff"/><stop offset="94%" stop-color="#7192ec"/><stop offset="100%" stop-color="#cbf5ff"/>
+  </linearGradient>
+  <radialGradient id="glint" cx="45%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="8%" stop-color="#ffffff" stop-opacity=".94"/><stop offset="28%" stop-color="#dffbff" stop-opacity=".54"/><stop offset="72%" stop-color="#cae4ff" stop-opacity=".13"/><stop offset="100%" stop-color="#a1c7ff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" class="ink"/></pattern>
+  <g id="flare">
+    <ellipse rx="65" ry="22" fill="url(#glint)"/>
+    <path d="M-72 0-5-1-1-2 0-13 1-2 5-1 72 0 4 1 1 2 0 14-1 2-4 1Z" fill="white"/>
+  </g>
+
+</defs>
+<g id="still">
+<rect x="0" y="0" width="768" height="480" fill="url(#day)"/>
+<ellipse rx="490" ry="393" transform="translate(300 235)" fill="url(#focus)" opacity="0.92"/>
+<path d="M42 0V480M726 0V480M0 76H768M0 428H768" fill="none" stroke="#738bb5" stroke-width="0.9" opacity="0.26"/>
+<rect x="0" y="0" width="768" height="480" fill="url(#grid)" opacity="0.15"/>
+
+<!-- Plate 04 -->
+<path d="M40 26H103V60H49L40 51Z" fill="#101624"/>
+<text x="71" y="52" fill="#ffdc09" font-size="26" font-weight="700" text-anchor="middle">04</text>
+<text x="121" y="53" fill="#101624" font-size="26" font-weight="600" letter-spacing="1.8">QUICK  /  FIND</text>
+<g transform="translate(692 27) scale(0.72)">
+<path d="M1 28 22 5h14L15 28H1Zm25-5L42 6l5 12-16 17H17l9-10ZM12 32h14L15 44H1Z" fill="#101624"/></g>
+<g transform="translate(42 448)">
+<path d="M0 0H38M646 0H684" fill="none" stroke="#101624" stroke-width="2"/>
+<path d="M52 0H632" fill="none" stroke="#101624" stroke-width="1.6" opacity=".45" stroke-dasharray="1 11"/></g>
+<g transform="translate(383 258)">
+<ellipse rx="290" ry="97" transform="rotate(-12)" stroke="#7e91ad" fill="none" opacity=".32"/>
+<ellipse rx="316" ry="113" transform="rotate(-12)" stroke="#7e91ad" fill="none" opacity=".32"/>
+<ellipse rx="342" ry="129" transform="rotate(-12)" stroke="#7e91ad" fill="none" opacity=".32"/>
+<ellipse rx="368" ry="145" transform="rotate(-12)" stroke="#7e91ad" fill="none" opacity=".32"/></g>
+<ellipse rx="300" ry="55" transform="translate(354 365)" fill="url(#shade)" opacity="0.78"/>
+<g transform="translate(367 220) rotate(-9) skewX(14) scale(1 .88)">
+<g transform="translate(-115 0)">
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="url(#shade)" transform="translate(-11 62)"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="#a0b0d0" stroke="url(#rim)" stroke-width="4" transform="translate(0 43)"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="url(#aberration)" transform="translate(0 37)"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="#a0b0d0" transform="translate(0 32)"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="url(#bezel)" transform="translate(0 4)"/>
+<g class="keyCtrl">
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="url(#mist)" stroke="url(#aberration)" stroke-width="5"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="none" transform="scale(.92 .91)" stroke="#f6f9ff" stroke-width="1.6"/>
+<path d="M-131 -83h241l21 21v145h-241l-21-21Z" fill="url(#haze)"/>
+<text x="0" y="21" fill="#101624" font-size="77" font-weight="800" letter-spacing="-3" text-anchor="middle" class="face">Ctrl</text>
+<use xlink:href="#flare" transform="translate(-87.33333333333333 -83) scale(0.6)"/></g></g>
+<path d="M48 22H103M75.5-6V50" fill="none" stroke="#101624" stroke-width="9"/>
+<g transform="translate(230 0)">
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="url(#shade)" transform="translate(-11 62)"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="#dc9b16" stroke="url(#rim)" stroke-width="4" transform="translate(0 43)"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="url(#aberration)" transform="translate(0 37)"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="#dc9b16" transform="translate(0 32)"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="url(#bezel)" transform="translate(0 4)"/>
+<g class="keyK">
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="#ffdc09" stroke="url(#aberration)" stroke-width="5"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="none" transform="scale(.92 .91)" stroke="#101624" stroke-width="1.6"/>
+<path d="M-88 -83h155l21 21v145h-155l-21-21Z" fill="url(#haze)"/>
+<text x="0" y="21" fill="#101624" font-size="83" font-weight="800" letter-spacing="-3" text-anchor="middle" class="face">K</text>
+<use xlink:href="#flare" transform="translate(-58.666666666666664 -83) scale(0.6)"/></g></g></g>
+<g transform="translate(653 352)">
+<circle cx="0" cy="0" r="51" fill="url(#deep)" stroke="url(#crystal)" stroke-width="4"/>
+<circle cx="-5" cy="-6" r="18" fill="none" stroke="#f6f9ff" stroke-width="6" />
+<path d="M9 9 25 25" fill="none" stroke="#f6f9ff" stroke-width="7"/></g>
+</g>
+</svg>

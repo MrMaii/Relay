@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="480" viewBox="0 0 768 480" role="img" aria-labelledby="title desc">
+<title id="title">Relay · MEMORY HANDOFF</title>
+<desc id="desc">Select a small excerpt, review it, then paste it into a new conversation.</desc>
+<style>
+  text{font-family:Consolas,"Liberation Mono",monospace}
+  .face{font-family:"Arial Narrow",Arial,sans-serif;font-weight:800}
+  .ink{fill:#152037}
+  .gold{fill:#ffda00}
+  .line{stroke:#6881a5}
+  .fine{stroke-width:1.4;fill:none}
+  .type{font-weight:600}
+  .shine{opacity:0}
+  .travel,.later,.latest{stroke-dasharray:8 222;stroke-dashoffset:-46}
+
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes relayTravel{0%,12%{stroke-dashoffset:14}65%,100%{stroke-dashoffset:-108}}
+    @keyframes relayPulse{0%,100%{opacity:.32}50%{opacity:1}}
+    @keyframes relayFloat{0%,100%{transform:translateY(3px)}50%{transform:translateY(-5px)}}
+    .travel,.later,.latest{animation:relayTravel 5.2s cubic-bezier(.48,0,.23,1) infinite both}
+    .later{animation-delay:.21s}
+    .latest{animation-delay:.42s}
+    .bloom{animation:relayPulse 4s ease-in-out infinite}
+    .float{animation:relayFloat 6s ease-in-out infinite}
+    @keyframes excerpt{0%,5%,100%{transform:translate(0,0)}19%,31%{transform:translate(29px,-14px)}53%,73%{transform:translate(337px,-12px)}82%{transform:translate(337px,-12px);opacity:0}82.1%{transform:translate(0,0);opacity:0}94%{opacity:1}}
+  .clip{animation:excerpt 7.2s cubic-bezier(.6,0,.2,1) infinite}
+  }
+  #still:target *{animation:none!important}
+</style>
+<defs>
+  <linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="54%">
+    <stop offset="0%" stop-color="#191e29"/><stop offset="28%" stop-color="#111622"/><stop offset="53%" stop-color="#101624"/><stop offset="89%" stop-color="#19253a"/><stop offset="100%" stop-color="#0d1420"/>
+  </linearGradient>
+  <radialGradient id="cobalt" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5777f9" stop-opacity=".61"/><stop offset="45%" stop-color="#3b5af6" stop-opacity=".29"/><stop offset="100%" stop-color="#1f3eff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mist" x1="9%" y1="4%" x2="92%" y2="96%">
+    <stop offset="0%" stop-color="#c0cde1" stop-opacity=".8"/><stop offset="16%" stop-color="#f8fcff" stop-opacity=".95"/><stop offset="38%" stop-color="#d0daed" stop-opacity=".85"/><stop offset="67%" stop-color="#f0f8ff" stop-opacity=".84"/><stop offset="84%" stop-color="#d4e3fb" stop-opacity=".79"/><stop offset="100%" stop-color="#f9fcff" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="rim" x1="3%" y1="96%" x2="100%" y2="5%">
+    <stop offset="0%" stop-color="#18243d"/><stop offset="7%" stop-color="#a5b9ff"/><stop offset="12%" stop-color="#ffffff"/><stop offset="17%" stop-color="#a3b7d0"/><stop offset="27%" stop-color="#fbffff"/><stop offset="36%" stop-color="#92adfe"/><stop offset="47%" stop-color="#ffffed"/><stop offset="54%" stop-color="#7c8eb8"/><stop offset="68%" stop-color="#343f66"/><stop offset="80%" stop-color="#d8edff"/><stop offset="95%" stop-color="#ffffff"/><stop offset="100%" stop-color="#435aab"/>
+  </linearGradient>
+  <linearGradient id="aberration" x1="2%" y1="69%" x2="91%" y2="35%">
+    <stop offset="0%" stop-color="#5871cc"/><stop offset="13%" stop-color="#fffffc"/><stop offset="21%" stop-color="#6872ff"/><stop offset="30%" stop-color="#fcffff"/><stop offset="34%" stop-color="#f8ce7f"/><stop offset="47%" stop-color="#c2f9ff"/><stop offset="49%" stop-color="#0a31ff"/><stop offset="55%" stop-color="#99ceff"/><stop offset="64%" stop-color="#ffeffe"/><stop offset="81%" stop-color="#ffc188"/><stop offset="85%" stop-color="#fffef5"/><stop offset="97%" stop-color="#dfe7ff"/><stop offset="100%" stop-color="#3486ff"/>
+  </linearGradient>
+  <linearGradient id="inkGlass" x1="0%" y1="10%" x2="100%" y2="40%">
+    <stop offset="0%" stop-color="#35405b"/><stop offset="9%" stop-color="#101728"/><stop offset="27%" stop-color="#111829"/><stop offset="32%" stop-color="#282f44"/><stop offset="47%" stop-color="#121724"/><stop offset="66%" stop-color="#101523"/><stop offset="87%" stop-color="#232c43"/><stop offset="96%" stop-color="#111a2d"/><stop offset="100%" stop-color="#252f44"/>
+  </linearGradient>
+  <linearGradient id="haze" x1="0%" y1="10%" x2="98%" y2="36%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".04"/><stop offset="27%" stop-color="#fffaff" stop-opacity=".03"/><stop offset="27.3%" stop-color="#caf1ff" stop-opacity=".18"/><stop offset="34%" stop-color="#ffffff" stop-opacity=".10"/><stop offset="45%" stop-color="#ffffff" stop-opacity=".02"/><stop offset="64%" stop-color="#ffffff" stop-opacity=".07"/><stop offset="66%" stop-color="#ffffff" stop-opacity=".2"/><stop offset="71%" stop-color="#ffffff" stop-opacity=".08"/><stop offset="72%" stop-color="#99b5ff" stop-opacity=".06"/><stop offset="81%" stop-color="#ffffff" stop-opacity=".04"/><stop offset="90%" stop-color="#ffffff" stop-opacity=".18"/><stop offset="100%" stop-color="#c1cbf8" stop-opacity=".08"/>
+  </linearGradient>
+  <radialGradient id="glint" cx="45%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="8%" stop-color="#ffffff" stop-opacity=".94"/><stop offset="28%" stop-color="#dffbff" stop-opacity=".54"/><stop offset="72%" stop-color="#cae4ff" stop-opacity=".13"/><stop offset="100%" stop-color="#a1c7ff" stop-opacity="0"/>
+  </radialGradient>
+  <g id="flare">
+    <ellipse rx="65" ry="22" fill="url(#glint)"/>
+    <path d="M-72 0-5-1-1-2 0-13 1-2 5-1 72 0 4 1 1 2 0 14-1 2-4 1Z" fill="white"/>
+  </g>
+
+</defs>
+<g id="still">
+<rect x="0" y="0" width="768" height="480" fill="url(#night)"/>
+<ellipse rx="490" ry="393" transform="translate(300 235)" fill="url(#cobalt)" opacity="0.28"/>
+<path d="M42 0V480M726 0V480M0 76H768M0 428H768" fill="none" stroke="#94b9ff" stroke-width="0.9" opacity="0.26"/>
+<path d="M0 112H768M0 160H768M0 208H768M0 256H768M0 304H768M0 352H768M0 400H768" fill="none" stroke="#94b9ff" stroke-width="1" stroke-dasharray="1 11" opacity=".38"/>
+
+<!-- Plate 10 -->
+<path d="M40 26H103V60H49L40 51Z" fill="#ffdc09"/>
+<text x="71" y="52" fill="#101624" font-size="26" font-weight="700" text-anchor="middle">10</text>
+<text x="121" y="53" fill="#f6f9ff" font-size="26" font-weight="600" letter-spacing="1.8">MEMORY HANDOFF</text>
+<g transform="translate(692 27) scale(0.72)">
+<path d="M1 28 22 5h14L15 28H1Zm25-5L42 6l5 12-16 17H17l9-10ZM12 32h14L15 44H1Z" fill="#f6f9ff"/></g>
+<g transform="translate(42 448)">
+<path d="M0 0H38M646 0H684" fill="none" stroke="#f6f9ff" stroke-width="2"/>
+<path d="M52 0H632" fill="none" stroke="#f6f9ff" stroke-width="1.6" opacity=".45" stroke-dasharray="1 11"/></g>
+<g transform="translate(83 111)">
+<path d="M0 0h216l24 24v245h-216l-24-24Z" fill="url(#inkGlass)" transform="translate(-4 7)"/>
+<path d="M0 0h216l24 24v245h-216l-24-24Z" fill="url(#mist)" stroke="url(#aberration)" stroke-width="2.5"/>
+<path d="M216 0v24h24Z" fill="#3357e9"/>
+<text x="24" y="45" fill="#101624" font-size="28" font-weight="650">AGENTS.md</text>
+<rect x="25" y="77" width="172" height="9" fill="#3357e9" opacity="0.36"/>
+<rect x="25" y="104" width="118" height="9" fill="#3357e9" opacity="0.36"/>
+<rect x="25" y="131" width="156" height="9" fill="#3357e9" opacity="0.36"/>
+<rect x="25" y="158" width="143" height="9" fill="#3357e9" opacity="0.36"/>
+<rect x="25" y="185" width="172" height="9" fill="#3357e9" opacity="0.36"/>
+<rect x="25" y="212" width="118" height="9" fill="#3357e9" opacity="0.36"/>
+<path d="M0 0h216l24 24v245h-216l-24-24Z" fill="url(#haze)" opacity="0.4"/></g>
+<g transform="translate(450 166)">
+<path d="M0 0h210l21 21v131h-210l-21-21Z" fill="url(#inkGlass)" stroke="url(#rim)" stroke-width="3"/>
+<path d="M24 151v34l41-34" fill="#bcd7ff"/>
+<text x="22" y="50" fill="#f6f9ff" font-size="24" font-weight="600">NEW CHAT</text>
+<rect x="22" y="81" width="131" height="9" fill="#a2c6ff" opacity="0.7"/>
+<rect x="22" y="102" width="159" height="9" fill="#a2c6ff" opacity="0.5"/>
+<g transform="translate(199 136)">
+<circle cx="0" cy="0" r="37" fill="#ffdc09"/>
+<path d="M0 14V-13L-13 0M0-13 13 0" fill="none" stroke="#101624" stroke-width="5"/></g></g>
+<path d="M279 269C366 269 386 245 458 245" fill="none" stroke="#f6f9ff" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M279 269C366 269 386 245 458 245" fill="none" stroke="#ffdc09" stroke-width="8" class="travel" pathLength="100" stroke-linecap="round"/>
+<g transform="translate(0 0)">
+<g class="clip">
+<g transform="translate(96 222)">
+<path d="M0 0h237l12 12v56h-237l-12-12Z" fill="#ffdc09" stroke="#f6f9ff" stroke-width="2"/>
+<path d="M15 35l8 9 16-20" fill="none" stroke="#101624" stroke-width="4"/>
+<rect x="58" y="21" width="160" height="8" fill="#101624"/>
+<rect x="58" y="39" width="121" height="8" fill="#101624"/></g></g></g>
+<use xlink:href="#flare" transform="translate(244 111) scale(0.81)"/>
+</g>
+</svg>

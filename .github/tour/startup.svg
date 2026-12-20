@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="480" viewBox="0 0 768 480" role="img" aria-labelledby="title desc">
+<title id="title">Relay · PRE-LAUNCH SYNC</title>
+<desc id="desc">Configure Claude and Codex separately before launch. Previously linked threads can receive updates.</desc>
+<style>
+  text{font-family:Consolas,"Liberation Mono",monospace}
+  .face{font-family:"Arial Narrow",Arial,sans-serif;font-weight:800}
+  .ink{fill:#152037}
+  .gold{fill:#ffda00}
+  .line{stroke:#6881a5}
+  .fine{stroke-width:1.4;fill:none}
+  .type{font-weight:600}
+  .shine{opacity:0}
+  .travel,.later,.latest{stroke-dasharray:8 222;stroke-dashoffset:-46}
+
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes touch{0%,100%,55%{transform:translateX(0)}40%{transform:translateX(-13px)}}
+  .sw1,.sw2{animation:touch 5.8s ease-in-out infinite}
+  .sw2{animation-delay:-2.6s}
+  }
+  #still:target *{animation:none!important}
+</style>
+<defs>
+  <linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="54%">
+    <stop offset="0%" stop-color="#191e29"/><stop offset="28%" stop-color="#111622"/><stop offset="53%" stop-color="#101624"/><stop offset="89%" stop-color="#19253a"/><stop offset="100%" stop-color="#0d1420"/>
+  </linearGradient>
+  <radialGradient id="cobalt" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#5777f9" stop-opacity=".61"/><stop offset="45%" stop-color="#3b5af6" stop-opacity=".29"/><stop offset="100%" stop-color="#1f3eff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="mist" x1="9%" y1="4%" x2="92%" y2="96%">
+    <stop offset="0%" stop-color="#c0cde1" stop-opacity=".8"/><stop offset="16%" stop-color="#f8fcff" stop-opacity=".95"/><stop offset="38%" stop-color="#d0daed" stop-opacity=".85"/><stop offset="67%" stop-color="#f0f8ff" stop-opacity=".84"/><stop offset="84%" stop-color="#d4e3fb" stop-opacity=".79"/><stop offset="100%" stop-color="#f9fcff" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="rim" x1="3%" y1="96%" x2="100%" y2="5%">
+    <stop offset="0%" stop-color="#18243d"/><stop offset="7%" stop-color="#a5b9ff"/><stop offset="12%" stop-color="#ffffff"/><stop offset="17%" stop-color="#a3b7d0"/><stop offset="27%" stop-color="#fbffff"/><stop offset="36%" stop-color="#92adfe"/><stop offset="47%" stop-color="#ffffed"/><stop offset="54%" stop-color="#7c8eb8"/><stop offset="68%" stop-color="#343f66"/><stop offset="80%" stop-color="#d8edff"/><stop offset="95%" stop-color="#ffffff"/><stop offset="100%" stop-color="#435aab"/>
+  </linearGradient>
+  <linearGradient id="aberration" x1="2%" y1="69%" x2="91%" y2="35%">
+    <stop offset="0%" stop-color="#5871cc"/><stop offset="13%" stop-color="#fffffc"/><stop offset="21%" stop-color="#6872ff"/><stop offset="30%" stop-color="#fcffff"/><stop offset="34%" stop-color="#f8ce7f"/><stop offset="47%" stop-color="#c2f9ff"/><stop offset="49%" stop-color="#0a31ff"/><stop offset="55%" stop-color="#99ceff"/><stop offset="64%" stop-color="#ffeffe"/><stop offset="81%" stop-color="#ffc188"/><stop offset="85%" stop-color="#fffef5"/><stop offset="97%" stop-color="#dfe7ff"/><stop offset="100%" stop-color="#3486ff"/>
+  </linearGradient>
+  <linearGradient id="inkGlass" x1="0%" y1="10%" x2="100%" y2="40%">
+    <stop offset="0%" stop-color="#35405b"/><stop offset="9%" stop-color="#101728"/><stop offset="27%" stop-color="#111829"/><stop offset="32%" stop-color="#282f44"/><stop offset="47%" stop-color="#121724"/><stop offset="66%" stop-color="#101523"/><stop offset="87%" stop-color="#232c43"/><stop offset="96%" stop-color="#111a2d"/><stop offset="100%" stop-color="#252f44"/>
+  </linearGradient>
+  <radialGradient id="glint" cx="45%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="8%" stop-color="#ffffff" stop-opacity=".94"/><stop offset="28%" stop-color="#dffbff" stop-opacity=".54"/><stop offset="72%" stop-color="#cae4ff" stop-opacity=".13"/><stop offset="100%" stop-color="#a1c7ff" stop-opacity="0"/>
+  </radialGradient>
+  <g id="flare">
+    <ellipse rx="65" ry="22" fill="url(#glint)"/>
+    <path d="M-72 0-5-1-1-2 0-13 1-2 5-1 72 0 4 1 1 2 0 14-1 2-4 1Z" fill="white"/>
+  </g>
+  <path id="claude" d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"/>
+  <path id="codex" fill-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"/>
+
+</defs>
+<g id="still">
+<rect x="0" y="0" width="768" height="480" fill="url(#night)"/>
+<ellipse rx="490" ry="393" transform="translate(570 235)" fill="url(#cobalt)" opacity="0.28"/>
+<path d="M42 0V480M726 0V480M0 76H768M0 428H768" fill="none" stroke="#94b9ff" stroke-width="0.9" opacity="0.26"/>
+<path d="M0 112H768M0 160H768M0 208H768M0 256H768M0 304H768M0 352H768M0 400H768" fill="none" stroke="#94b9ff" stroke-width="1" stroke-dasharray="1 11" opacity=".38"/>
+
+<!-- Plate 11 -->
+<path d="M40 26H103V60H49L40 51Z" fill="#ffdc09"/>
+<text x="71" y="52" fill="#101624" font-size="26" font-weight="700" text-anchor="middle">11</text>
+<text x="121" y="53" fill="#f6f9ff" font-size="26" font-weight="600" letter-spacing="1.8">PRE-LAUNCH SYNC</text>
+<g transform="translate(692 27) scale(0.72)">
+<path d="M1 28 22 5h14L15 28H1Zm25-5L42 6l5 12-16 17H17l9-10ZM12 32h14L15 44H1Z" fill="#f6f9ff"/></g>
+<g transform="translate(42 448)">
+<path d="M0 0H38M646 0H684" fill="none" stroke="#f6f9ff" stroke-width="2"/>
+<path d="M52 0H632" fill="none" stroke="#f6f9ff" stroke-width="1.6" opacity=".45" stroke-dasharray="1 11"/></g>
+<g transform="translate(384 250)">
+<ellipse rx="226" ry="94" fill="none" stroke="#7da4ce" transform="rotate(-20)" opacity=".31"/>
+<ellipse rx="260" ry="106" fill="none" stroke="#7da4ce" transform="rotate(-20)" opacity=".31"/>
+<ellipse rx="294" ry="118" fill="none" stroke="#7da4ce" transform="rotate(-20)" opacity=".31"/>
+<ellipse rx="328" ry="130" fill="none" stroke="#7da4ce" transform="rotate(-20)" opacity=".31"/>
+<ellipse rx="362" ry="142" fill="none" stroke="#7da4ce" transform="rotate(-20)" opacity=".31"/></g>
+<g transform="translate(0 167)">
+<rect x="165" y="-62" width="438" height="131" fill="#030919" rx="65"/>
+<rect x="165" y="-65" width="438" height="130" fill="#ffdc09" rx="65" stroke="url(#rim)" stroke-width="3.4"/>
+<rect x="176" y="-55" width="416" height="110" fill="none" rx="55" stroke="#fff" stroke-opacity=".32"/>
+<text x="227" y="12" fill="#101624" font-size="38" font-weight="770" class="face">CLAUDE</text>
+<g class="sw1">
+<g transform="translate(528 0)">
+<circle cx="-3" cy="4" r="52" fill="#172455"/>
+<circle cx="0" cy="0" r="52" fill="url(#mist)" stroke="url(#aberration)" stroke-width="3"/>
+<circle cx="0" cy="0" r="47" fill="none" stroke="#f6f9ff" stroke-width="1.4"/>
+<use xlink:href="#claude" transform="translate(-31 -31) scale(2.583)" fill="#101624"/>
+<use xlink:href="#flare" transform="translate(18 -48) rotate(5) scale(0.51)"/></g></g>
+<g transform="translate(647 0)">
+<circle cx="0" cy="0" r="19" fill="none" stroke="#ffdc09" stroke-width="2" />
+<circle cx="0" cy="0" r="9" fill="#ffdc09" stroke="#ffdc09" stroke-width="2"/></g></g>
+<g transform="translate(0 335)">
+<rect x="165" y="-62" width="438" height="131" fill="#030919" rx="65"/>
+<rect x="165" y="-65" width="438" height="130" fill="url(#inkGlass)" rx="65" stroke="url(#rim)" stroke-width="3.4"/>
+<rect x="176" y="-55" width="416" height="110" fill="none" rx="55" stroke="#fff" stroke-opacity=".32"/>
+<text x="340" y="12" fill="#f6f9ff" font-size="38" font-weight="770" class="face">CODEX</text>
+<g class="sw2">
+<g transform="translate(240 0)">
+<circle cx="-3" cy="4" r="52" fill="#172455"/>
+<circle cx="0" cy="0" r="52" fill="url(#mist)" stroke="url(#aberration)" stroke-width="3"/>
+<circle cx="0" cy="0" r="47" fill="none" stroke="#f6f9ff" stroke-width="1.4"/>
+<use xlink:href="#codex" transform="translate(-31 -31) scale(2.583)" fill="#101624"/>
+<use xlink:href="#flare" transform="translate(18 -48) rotate(5) scale(0.51)"/></g></g>
+<g transform="translate(121 0)">
+<circle cx="0" cy="0" r="19" fill="none" stroke="#a2c6ff" stroke-width="2" />
+<circle cx="0" cy="0" r="9" fill="none" stroke="#a2c6ff" stroke-width="2"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="480" viewBox="0 0 768 480" role="img" aria-labelledby="title desc">
+<title id="title">Relay · HISTORY  /  UNDO</title>
+<desc id="desc">Review recorded batches and undo the last one while protecting newer edits.</desc>
+<style>
+  text{font-family:Consolas,"Liberation Mono",monospace}
+  .face{font-family:"Arial Narrow",Arial,sans-serif;font-weight:800}
+  .ink{fill:#152037}
+  .gold{fill:#ffda00}
+  .line{stroke:#6881a5}
+  .fine{stroke-width:1.4;fill:none}
+  .type{font-weight:600}
+  .shine{opacity:0}
+  .travel,.later,.latest{stroke-dasharray:8 222;stroke-dashoffset:-46}
+
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes relayTravel{0%,12%{stroke-dashoffset:14}65%,100%{stroke-dashoffset:-108}}
+    @keyframes relayPulse{0%,100%{opacity:.32}50%{opacity:1}}
+    @keyframes relayFloat{0%,100%{transform:translateY(3px)}50%{transform:translateY(-5px)}}
+    .travel,.later,.latest{animation:relayTravel 5.2s cubic-bezier(.48,0,.23,1) infinite both}
+    .later{animation-delay:.21s}
+    .latest{animation-delay:.42s}
+    .bloom{animation:relayPulse 4s ease-in-out infinite}
+    .float{animation:relayFloat 6s ease-in-out infinite}
+    @keyframes rewind{0%,15%{transform:rotate(0)}64%,100%{transform:rotate(-360deg)}}
+  .dial{animation:rewind 7.2s cubic-bezier(.66,0,.13,1) infinite}
+  }
+  #still:target *{animation:none!important}
+</style>
+<defs>
+  <linearGradient id="day" x1="0%" y1="10%" x2="97%" y2="79%">
+    <stop offset="0%" stop-color="#e5eaf0"/><stop offset="28%" stop-color="#eff2f5"/><stop offset="52%" stop-color="#fbfcfb"/><stop offset="67%" stop-color="#eff3f8"/><stop offset="85%" stop-color="#d9e1ed"/><stop offset="100%" stop-color="#eff2f6"/>
+  </linearGradient>
+  <radialGradient id="focus" cx="51%" cy="48%" r="56%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".98"/><stop offset="43%" stop-color="#ffffff" stop-opacity=".74"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="shade" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#14285c" stop-opacity=".48"/><stop offset="28%" stop-color="#2d3a73" stop-opacity=".36"/><stop offset="72%" stop-color="#324b87" stop-opacity=".13"/><stop offset="100%" stop-color="#3c549a" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aberration" x1="2%" y1="69%" x2="91%" y2="35%">
+    <stop offset="0%" stop-color="#5871cc"/><stop offset="13%" stop-color="#fffffc"/><stop offset="21%" stop-color="#6872ff"/><stop offset="30%" stop-color="#fcffff"/><stop offset="34%" stop-color="#f8ce7f"/><stop offset="47%" stop-color="#c2f9ff"/><stop offset="49%" stop-color="#0a31ff"/><stop offset="55%" stop-color="#99ceff"/><stop offset="64%" stop-color="#ffeffe"/><stop offset="81%" stop-color="#ffc188"/><stop offset="85%" stop-color="#fffef5"/><stop offset="97%" stop-color="#dfe7ff"/><stop offset="100%" stop-color="#3486ff"/>
+  </linearGradient>
+  <linearGradient id="deep" x1="0%" y1="0%" x2="88%" y2="98%">
+    <stop offset="0%" stop-color="#8dc8ff"/><stop offset="7%" stop-color="#0041e5"/><stop offset="13%" stop-color="#153897"/><stop offset="17%" stop-color="#0b1b3c"/><stop offset="24%" stop-color="#111c2b"/><stop offset="34%" stop-color="#111b2e"/><stop offset="49%" stop-color="#132447"/><stop offset="57%" stop-color="#101f3a"/><stop offset="62%" stop-color="#0c1931"/><stop offset="75%" stop-color="#080e1a"/><stop offset="81%" stop-color="#041951"/><stop offset="90%" stop-color="#0036f3"/><stop offset="95%" stop-color="#0d54fa"/><stop offset="100%" stop-color="#cfedff"/>
+  </linearGradient>
+  <radialGradient id="glint" cx="45%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="8%" stop-color="#ffffff" stop-opacity=".94"/><stop offset="28%" stop-color="#dffbff" stop-opacity=".54"/><stop offset="72%" stop-color="#cae4ff" stop-opacity=".13"/><stop offset="100%" stop-color="#a1c7ff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" class="ink"/></pattern>
+  <g id="flare">
+    <ellipse rx="65" ry="22" fill="url(#glint)"/>
+    <path d="M-72 0-5-1-1-2 0-13 1-2 5-1 72 0 4 1 1 2 0 14-1 2-4 1Z" fill="white"/>
+  </g>
+  <g id="pin">
+<path d="M-14 0 0-14 14 0 0 14Z" fill="#0d1523" stroke="#fff" stroke-width="3"/>
+<path d="M-7 0 0-7 7 0 0 7Z" fill="#ffda00"/></g>
+
+</defs>
+<g id="still">
+<rect x="0" y="0" width="768" height="480" fill="url(#day)"/>
+<ellipse rx="490" ry="393" transform="translate(300 235)" fill="url(#focus)" opacity="0.92"/>
+<path d="M42 0V480M726 0V480M0 76H768M0 428H768" fill="none" stroke="#738bb5" stroke-width="0.9" opacity="0.26"/>
+<rect x="0" y="0" width="768" height="480" fill="url(#grid)" opacity="0.15"/>
+
+<!-- Plate 12 -->
+<path d="M40 26H103V60H49L40 51Z" fill="#101624"/>
+<text x="71" y="52" fill="#ffdc09" font-size="26" font-weight="700" text-anchor="middle">12</text>
+<text x="121" y="53" fill="#101624" font-size="26" font-weight="600" letter-spacing="1.8">HISTORY  /  UNDO</text>
+<g transform="translate(692 27) scale(0.72)">
+<path d="M1 28 22 5h14L15 28H1Zm25-5L42 6l5 12-16 17H17l9-10ZM12 32h14L15 44H1Z" fill="#101624"/></g>
+<g transform="translate(42 448)">
+<path d="M0 0H38M646 0H684" fill="none" stroke="#101624" stroke-width="2"/>
+<path d="M52 0H632" fill="none" stroke="#101624" stroke-width="1.6" opacity=".45" stroke-dasharray="1 11"/></g>
+<g transform="translate(385 252)">
+<ellipse rx="215" ry="29" transform="translate(0 154)" fill="url(#shade)" opacity="0.78"/>
+<circle cx="0" cy="0" r="161" fill="none" stroke="#8196dc" stroke-width="1.2" />
+<path d="M0 -167l0 17M8.7 -166.8l-0.5 9M17.5 -166.1l-0.9 9M26.1 -164.9l-1.4 8.9M34.7 -163.4l-1.9 8.8M43.2 -161.3l-4.4 16.4M51.6 -158.8l-2.8 8.6M59.8 -155.9l-3.2 8.4M67.9 -152.6l-3.7 8.2M75.8 -148.8l-4.1 8M83.5 -144.6l-8.5 14.7M91 -140.1l-4.9 7.5M98.2 -135.1l-5.3 7.3M105.1 -129.8l-5.7 7M111.7 -124.1l-6 6.7M118.1 -118.1l-12 12M124.1 -111.7l-6.7 6M129.8 -105.1l-7 5.7M135.1 -98.2l-7.3 5.3M140.1 -91l-7.5 4.9M144.6 -83.5l-14.7 8.5M148.8 -75.8l-8 4.1M152.6 -67.9l-8.2 3.7M155.9 -59.8l-8.4 3.2M158.8 -51.6l-8.6 2.8M161.3 -43.2l-16.4 4.4M163.4 -34.7l-8.8 1.9M164.9 -26.1l-8.9 1.4M166.1 -17.5l-9 0.9M166.8 -8.7l-9 0.5M167 0l-17 0M166.8 8.7l-9 -0.5M166.1 17.5l-9 -0.9M164.9 26.1l-8.9 -1.4M163.4 34.7l-8.8 -1.9M161.3 43.2l-16.4 -4.4M158.8 51.6l-8.6 -2.8M155.9 59.8l-8.4 -3.2M152.6 67.9l-8.2 -3.7M148.8 75.8l-8 -4.1M144.6 83.5l-14.7 -8.5M140.1 91l-7.5 -4.9M135.1 98.2l-7.3 -5.3M129.8 105.1l-7 -5.7M124.1 111.7l-6.7 -6M118.1 118.1l-12 -12M111.7 124.1l-6 -6.7M105.1 129.8l-5.7 -7M98.2 135.1l-5.3 -7.3M91 140.1l-4.9 -7.5M83.5 144.6l-8.5 -14.7M75.8 148.8l-4.1 -8M67.9 152.6l-3.7 -8.2M59.8 155.9l-3.2 -8.4M51.6 158.8l-2.8 -8.6M43.2 161.3l-4.4 -16.4M34.7 163.4l-1.9 -8.8M26.1 164.9l-1.4 -8.9M17.5 166.1l-0.9 -9M8.7 166.8l-0.5 -9M0 167l0 -17M-8.7 166.8l0.5 -9M-17.5 166.1l0.9 -9M-26.1 164.9l1.4 -8.9M-34.7 163.4l1.9 -8.8M-43.2 161.3l4.4 -16.4M-51.6 158.8l2.8 -8.6M-59.8 155.9l3.2 -8.4M-67.9 152.6l3.7 -8.2M-75.8 148.8l4.1 -8M-83.5 144.6l8.5 -14.7M-91 140.1l4.9 -7.5M-98.2 135.1l5.3 -7.3M-105.1 129.8l5.7 -7M-111.7 124.1l6 -6.7M-118.1 118.1l12 -12M-124.1 111.7l6.7 -6M-129.8 105.1l7 -5.7M-135.1 98.2l7.3 -5.3M-140.1 91l7.5 -4.9M-144.6 83.5l14.7 -8.5M-148.8 75.8l8 -4.1M-152.6 67.9l8.2 -3.7M-155.9 59.8l8.4 -3.2M-158.8 51.6l8.6 -2.8M-161.3 43.2l16.4 -4.4M-163.4 34.7l8.8 -1.9M-164.9 26.1l8.9 -1.4M-166.1 17.5l9 -0.9M-166.8 8.7l9 -0.5M-167 0l17 0M-166.8 -8.7l9 0.5M-166.1 -17.5l9 0.9M-164.9 -26.1l8.9 1.4M-163.4 -34.7l8.8 1.9M-161.3 -43.2l16.4 4.4M-158.8 -51.6l8.6 2.8M-155.9 -59.8l8.4 3.2M-152.6 -67.9l8.2 3.7M-148.8 -75.8l8 4.1M-144.6 -83.5l14.7 8.5M-140.1 -91l7.5 4.9M-135.1 -98.2l7.3 5.3M-129.8 -105.1l7 5.7M-124.1 -111.7l6.7 6M-118.1 -118.1l12 12M-111.7 -124.1l6 6.7M-105.1 -129.8l5.7 7M-98.2 -135.1l5.3 7.3M-91 -140.1l4.9 7.5M-83.5 -144.6l8.5 14.7M-75.8 -148.8l4.1 8M-67.9 -152.6l3.7 8.2M-59.8 -155.9l3.2 8.4M-51.6 -158.8l2.8 8.6M-43.2 -161.3l4.4 16.4M-34.7 -163.4l1.9 8.8M-26.1 -164.9l1.4 8.9M-17.5 -166.1l0.9 9M-8.7 -166.8l0.5 9" fill="none" stroke="#101624" stroke-width="1.65" opacity="0.66"/>
+<circle cx="0" cy="0" r="115" fill="none" stroke="#3357e9" stroke-width="1.4" />
+<circle cx="0" cy="0" r="103" fill="url(#deep)" stroke="url(#aberration)" stroke-width="6"/>
+<g transform="rotate(-24)">
+<g class="dial">
+<path d="M0-88V0L48 13" fill="none" stroke="#f6f9ff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="11" fill="#ffdc09"/></g></g>
+<use xlink:href="#flare" transform="translate(13 -102) scale(0.7)"/></g>
+<path d="M266 181A143 143 0 1 1 251 300" fill="none" stroke="#101624" stroke-width="15"/>
+<path d="M266 181A143 143 0 1 1 251 300" fill="none" stroke="#ffdc09" stroke-width="10"/>
+<path d="M251 300A143 143 0 1 0 266 181" fill="none" stroke="#f6f9ff" stroke-width="7" class="travel" pathLength="100" stroke-linecap="round"/>
+<path d="M233 223 243 155 294 192Z" fill="#ffdc09" stroke="#101624" stroke-width="4"/>
+<g transform="translate(95 207)">
+<path d="M0 58H139M439 58H576" fill="none" stroke="#66798f" stroke-width="2.2" stroke-dasharray="3 5"/>
+<text x="0" y="30" fill="#66798f" font-size="45" font-weight="750" class="face">02</text>
+<text x="581" y="30" fill="#101624" font-size="45" font-weight="750" class="face" text-anchor="end">01</text>
+<use xlink:href="#pin" transform="translate(0 58)"/>
+<use xlink:href="#pin" transform="translate(581 58)"/></g>
+</g>
+</svg>
