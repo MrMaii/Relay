@@ -7,6 +7,9 @@
 !/NOTICE
 !/README.md
 !/README.en.md
+!/.github/
+/.github/*
+!/.github/poster.svg
 !/使用说明.md
 !/CONTRIBUTING.md
 !/SECURITY.md
